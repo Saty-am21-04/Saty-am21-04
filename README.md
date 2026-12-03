@@ -1,4 +1,4 @@
-### Hi there 👋 I'm Satyam Mondal
+### Hi there 👋 I'm Satyam Mondal  
 
 Computer Science & Engineering undergraduate (**3rd Year, 5th Semester**) at **RCC Institute of Information Technology (RCCIIT), Kolkata** (Expected Graduation: **2028**). Focused on **backend and full-stack web development** with the **MERN stack**, while expanding into **Next.js**, **Django**, and **cybersecurity**.
 
@@ -11,11 +11,7 @@ Computer Science & Engineering undergraduate (**3rd Year, 5th Semester**) at **R
 ---
 
 ### Connect With Me
-- **LinkedIn:** [linkedin.com/in/satyammondal](https://www.linkedin.com/in/satyammondal/)
-- **GitHub:** [github.com/Saty-am21-04](https://github.com/Saty-am21-04/)
-- **LeetCode:** [leetcode.com/u/saty-am21-04](https://leetcode.com/u/saty-am21-04/)
-- **HackerRank:** [hackerrank.com/profile/s08047938](https://www.hackerrank.com/profile/s08047938)
-- **X:** [x.com/Satyam210406](https://x.com/Satyam210406)
+_[LinkedIn](https://www.linkedin.com/in/satyam-mondal-b40316252/)  |  [GitHub](https://github.com/Saty-am21-04)  |  [LeetCode](https://leetcode.com/u/saty-am21-04/) |  [HackerRank](https://www.hackerrank.com/profile/s08047938)  |  [X](https://x.com/Satyam210406)_
 
 ---
 
@@ -48,12 +44,10 @@ Computer Science & Engineering undergraduate (**3rd Year, 5th Semester**) at **R
 
 ---
 
-### Academics
-- **B.Tech in CSE — RCCIIT, Kolkata** (Expected 2028) | SGPA: **9.35** (Sem 1), **9.44** (Sem 2), **9.35** (Sem 3), **9.57** (Sem 4)
-- **Higher Secondary (10+2) — WBCHSE:** **84.80%** | **Madhyamik (10th) — WBBSE:** **89.71%**
-
-## HACKATHON ACHIEVEMENTS
+### HACKATHON ACHIEVEMENTS
 - **Hexafalls 2:** Sustainability Track Winner (July 2026)  |  [LinkedIn](https://lnkd.in/p/dJaHACiE)
 - **Hackolution 2k26:** Best Innovative Team (May 2026)  |  [LinkedIn](https://lnkd.in/p/dSAEAvkt)
 - **Agentic Premier League:** Winner — organized by GDG Cloud Kolkata (May 2026)  |  [LinkedIn](https://lnkd.in/p/dNBYrgJJ)
 - **Winter Solstice Hackathon:** 2nd Runner Up (Jan 2026)  |  [LinkedIn](https://lnkd.in/p/d3xjjpv8)
+
+---
